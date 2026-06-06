@@ -1,0 +1,11 @@
+# .NET build artifacts
+bin/
+obj/
+*.user
+
+# macOS
+.DS_Store
+
+# IDE
+.vs/
+.idea/
